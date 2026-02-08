@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5292852470625df5d81803bd6ad01b9c, type: 3}
+  m_Name: 6_yellow
+  m_EditorClassIdentifier: 
+  color: 3
+  type: 0
+  value: 6
+  cardSprite: {fileID: -274059271300656949, guid: 0fac526e9a7956c4bb28eebf2c707123, type: 3}

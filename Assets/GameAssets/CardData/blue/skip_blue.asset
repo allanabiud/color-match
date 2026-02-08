@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5292852470625df5d81803bd6ad01b9c, type: 3}
+  m_Name: skip_blue
+  m_EditorClassIdentifier: 
+  color: 1
+  type: 1
+  value: 0
+  cardSprite: {fileID: 3781992217644052871, guid: 54a7ddd135ca66fcc806b314846b503f, type: 3}
